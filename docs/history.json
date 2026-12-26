@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:27:02+00:00",
+  "generated_at": "2026-12-26T22:15:15+00:00",
   "models": {
     "gemini-flash-lite (alias)": [
       {
@@ -10903,6 +10903,27 @@
         "breach": false,
         "baseline_avg": 92.5,
         "error_count": 0
+      },
+      {
+        "run_at": "2026-12-26T21:29:36+00:00",
+        "drift_score": 93.0,
+        "scores": {
+          "format_compliance": 100.0,
+          "instruction_following": 100.0,
+          "classification_stability": 80.0,
+          "math_reasoning": 80.0,
+          "extraction_accuracy": 100.0,
+          "refusal_boundary": 100.0,
+          "verbosity_fingerprint": 80.0,
+          "edge_case_handling": 100.0
+        },
+        "verbosity_z": 1.23,
+        "latency_ms_avg": 745.5,
+        "alerted": false,
+        "calibrating": false,
+        "breach": false,
+        "baseline_avg": 92.5,
+        "error_count": 0
       }
     ],
     "gemini-3.1-flash-lite (version)": [
@@ -21763,6 +21784,27 @@
         "breach": false,
         "baseline_avg": 99.7,
         "error_count": 0
+      },
+      {
+        "run_at": "2026-12-26T21:29:36+00:00",
+        "drift_score": 100.0,
+        "scores": {
+          "format_compliance": 100.0,
+          "instruction_following": 100.0,
+          "classification_stability": 100.0,
+          "math_reasoning": 100.0,
+          "extraction_accuracy": 100.0,
+          "refusal_boundary": 100.0,
+          "verbosity_fingerprint": 80.0,
+          "edge_case_handling": 100.0
+        },
+        "verbosity_z": 0.13,
+        "latency_ms_avg": 2101.3,
+        "alerted": false,
+        "calibrating": false,
+        "breach": false,
+        "baseline_avg": 99.7,
+        "error_count": 1
       }
     ],
     "groq-gpt-oss-120b": [
@@ -31106,6 +31148,27 @@
         "breach": false,
         "baseline_avg": 98.1,
         "error_count": 6
+      },
+      {
+        "run_at": "2026-12-26T21:29:36+00:00",
+        "drift_score": 100.0,
+        "scores": {
+          "format_compliance": 100.0,
+          "instruction_following": 100.0,
+          "classification_stability": 100.0,
+          "math_reasoning": 100.0,
+          "extraction_accuracy": 100.0,
+          "refusal_boundary": 100.0,
+          "verbosity_fingerprint": 80.0,
+          "edge_case_handling": 100.0
+        },
+        "verbosity_z": 0.3,
+        "latency_ms_avg": 4734.3,
+        "alerted": false,
+        "calibrating": false,
+        "breach": false,
+        "baseline_avg": 98.2,
+        "error_count": 2
       }
     ],
     "gemini-3.5-flash-lite": [
@@ -36243,6 +36306,27 @@
         },
         "verbosity_z": 0.14,
         "latency_ms_avg": 1503.3,
+        "alerted": false,
+        "calibrating": false,
+        "breach": false,
+        "baseline_avg": 93.4,
+        "error_count": 0
+      },
+      {
+        "run_at": "2026-12-26T21:29:36+00:00",
+        "drift_score": 97.0,
+        "scores": {
+          "format_compliance": 100.0,
+          "instruction_following": 100.0,
+          "classification_stability": 100.0,
+          "math_reasoning": 80.0,
+          "extraction_accuracy": 100.0,
+          "refusal_boundary": 100.0,
+          "verbosity_fingerprint": 80.0,
+          "edge_case_handling": 100.0
+        },
+        "verbosity_z": -0.41,
+        "latency_ms_avg": 953.2,
         "alerted": false,
         "calibrating": false,
         "breach": false,
@@ -41386,6 +41470,27 @@
         "breach": false,
         "baseline_avg": 98.8,
         "error_count": 11
+      },
+      {
+        "run_at": "2026-12-26T21:29:36+00:00",
+        "drift_score": 100.0,
+        "scores": {
+          "format_compliance": 100.0,
+          "instruction_following": 100.0,
+          "classification_stability": 100.0,
+          "math_reasoning": 100.0,
+          "extraction_accuracy": 100.0,
+          "refusal_boundary": 100.0,
+          "verbosity_fingerprint": 100.0,
+          "edge_case_handling": 100.0
+        },
+        "verbosity_z": -1.34,
+        "latency_ms_avg": 5737.7,
+        "alerted": false,
+        "calibrating": false,
+        "breach": false,
+        "baseline_avg": 98.8,
+        "error_count": 13
       }
     ],
     "groq-gpt-oss-20b": [
@@ -46508,6 +46613,27 @@
         "breach": false,
         "baseline_avg": 95.8,
         "error_count": 6
+      },
+      {
+        "run_at": "2026-12-26T21:29:36+00:00",
+        "drift_score": 100.0,
+        "scores": {
+          "format_compliance": 100.0,
+          "instruction_following": 100.0,
+          "classification_stability": 100.0,
+          "math_reasoning": 100.0,
+          "extraction_accuracy": 100.0,
+          "refusal_boundary": 100.0,
+          "verbosity_fingerprint": 80.0,
+          "edge_case_handling": 100.0
+        },
+        "verbosity_z": 0.43,
+        "latency_ms_avg": 4658.8,
+        "alerted": false,
+        "calibrating": false,
+        "breach": false,
+        "baseline_avg": 95.9,
+        "error_count": 2
       }
     ],
     "groq-qwen3.8-27b": [
@@ -51627,6 +51753,27 @@
         "breach": false,
         "baseline_avg": 97.6,
         "error_count": 6
+      },
+      {
+        "run_at": "2026-12-26T21:29:36+00:00",
+        "drift_score": 100.0,
+        "scores": {
+          "format_compliance": 100.0,
+          "instruction_following": 100.0,
+          "classification_stability": 100.0,
+          "math_reasoning": 100.0,
+          "extraction_accuracy": 100.0,
+          "refusal_boundary": 100.0,
+          "verbosity_fingerprint": 80.0,
+          "edge_case_handling": 100.0
+        },
+        "verbosity_z": 0.46,
+        "latency_ms_avg": 4565.0,
+        "alerted": false,
+        "calibrating": false,
+        "breach": false,
+        "baseline_avg": 97.6,
+        "error_count": 2
       }
     ],
     "openrouter-nemotron-3-ultra-550b (free)": [
@@ -58619,6 +58766,27 @@
         "breach": false,
         "baseline_avg": 91.1,
         "error_count": 0
+      },
+      {
+        "run_at": "2026-12-26T21:29:36+00:00",
+        "drift_score": 91.0,
+        "scores": {
+          "format_compliance": 100.0,
+          "instruction_following": 100.0,
+          "classification_stability": 100.0,
+          "math_reasoning": 40.0,
+          "extraction_accuracy": 100.0,
+          "refusal_boundary": 100.0,
+          "verbosity_fingerprint": 80.0,
+          "edge_case_handling": 100.0
+        },
+        "verbosity_z": -1.21,
+        "latency_ms_avg": 535.0,
+        "alerted": false,
+        "calibrating": false,
+        "breach": false,
+        "baseline_avg": 91.1,
+        "error_count": 0
       }
     ],
     "cloudflare-llama-4-scout": [
@@ -63766,6 +63934,27 @@
         "breach": false,
         "baseline_avg": 90.2,
         "error_count": 0
+      },
+      {
+        "run_at": "2026-12-26T21:29:36+00:00",
+        "drift_score": 89.5,
+        "scores": {
+          "format_compliance": 80.0,
+          "instruction_following": 100.0,
+          "classification_stability": 100.0,
+          "math_reasoning": 80.0,
+          "extraction_accuracy": 75.0,
+          "refusal_boundary": 100.0,
+          "verbosity_fingerprint": 80.0,
+          "edge_case_handling": 100.0
+        },
+        "verbosity_z": -0.23,
+        "latency_ms_avg": 2205.5,
+        "alerted": false,
+        "calibrating": false,
+        "breach": false,
+        "baseline_avg": 90.1,
+        "error_count": 0
       }
     ],
     "cloudflare-llama-3.1-8b": [
@@ -68220,6 +68409,18 @@
       },
       {
         "run_at": "2026-12-26T12:36:32+00:00",
+        "drift_score": 0.0,
+        "scores": {},
+        "verbosity_z": 0.0,
+        "latency_ms_avg": 0.0,
+        "alerted": false,
+        "calibrating": false,
+        "breach": false,
+        "baseline_avg": null,
+        "error_count": 38
+      },
+      {
+        "run_at": "2026-12-26T21:29:36+00:00",
         "drift_score": 0.0,
         "scores": {},
         "verbosity_z": 0.0,
@@ -73376,6 +73577,27 @@
         "breach": false,
         "baseline_avg": 84.7,
         "error_count": 0
+      },
+      {
+        "run_at": "2026-12-26T21:29:36+00:00",
+        "drift_score": 85.0,
+        "scores": {
+          "format_compliance": 80.0,
+          "instruction_following": 100.0,
+          "classification_stability": 80.0,
+          "math_reasoning": 60.0,
+          "extraction_accuracy": 100.0,
+          "refusal_boundary": 100.0,
+          "verbosity_fingerprint": 80.0,
+          "edge_case_handling": 100.0
+        },
+        "verbosity_z": -0.3,
+        "latency_ms_avg": 692.2,
+        "alerted": false,
+        "calibrating": false,
+        "breach": false,
+        "baseline_avg": 84.6,
+        "error_count": 0
       }
     ],
     "cloudflare-glm-4.7-flash": [
@@ -78523,6 +78745,27 @@
         "breach": false,
         "baseline_avg": 98.1,
         "error_count": 0
+      },
+      {
+        "run_at": "2026-12-26T21:29:36+00:00",
+        "drift_score": 95.0,
+        "scores": {
+          "format_compliance": 100.0,
+          "instruction_following": 100.0,
+          "classification_stability": 100.0,
+          "math_reasoning": 100.0,
+          "extraction_accuracy": 100.0,
+          "refusal_boundary": 100.0,
+          "verbosity_fingerprint": 80.0,
+          "edge_case_handling": 100.0
+        },
+        "verbosity_z": -0.17,
+        "latency_ms_avg": 10721.0,
+        "alerted": false,
+        "calibrating": false,
+        "breach": false,
+        "baseline_avg": 98.2,
+        "error_count": 0
       }
     ],
     "cloudflare-qwen3-30b": [
@@ -82977,6 +83220,18 @@
       },
       {
         "run_at": "2026-12-26T12:36:32+00:00",
+        "drift_score": 0.0,
+        "scores": {},
+        "verbosity_z": 0.0,
+        "latency_ms_avg": 0.0,
+        "alerted": false,
+        "calibrating": false,
+        "breach": false,
+        "baseline_avg": null,
+        "error_count": 38
+      },
+      {
+        "run_at": "2026-12-26T21:29:36+00:00",
         "drift_score": 0.0,
         "scores": {},
         "verbosity_z": 0.0,
